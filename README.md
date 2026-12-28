@@ -1,7 +1,6 @@
-<a href="https://latticeleaf.com"><img src="assets/shelf.svg" width="100%" alt="Soham Jadhav — portfolio" /></a>
+<img src="assets/shelf.svg" width="100%" alt="Soham Jadhav — portfolio" />
 
 <p align="center">
-  <a href="https://latticeleaf.com"><strong>Portfolio ↗</strong></a>　·　
   <a href="https://github.com/sohamvjadhav?tab=repositories"><strong>Repositories</strong></a>　·　
   <a href="https://huggingface.co/sohamvjadhav"><strong>Hugging Face</strong></a>　·　
   <a href="https://x.com/sohamvjadhav"><strong>X</strong></a>
