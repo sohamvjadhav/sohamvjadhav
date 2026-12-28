@@ -1,4 +1,4 @@
-<a href="https://latticeleaf.com"><img src="assets/shelf.gif" width="100%" alt="Soham Jadhav — portfolio" /></a>
+<a href="https://latticeleaf.com"><img src="assets/shelf.svg" width="100%" alt="Soham Jadhav — portfolio" /></a>
 
 <p align="center">
   <a href="https://latticeleaf.com"><strong>Portfolio ↗</strong></a>　·　
@@ -19,7 +19,7 @@ The part I enjoy most comes after the first working model: **How do I know when 
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/vol-1.svg" width="100%" alt="01 · Graph ML" />
+<a href="https://github.com/sohamvjadhav/Mule-Hunt"><img src="assets/vol-1.svg" width="100%" alt="01 · Graph ML" /></a>
 
 ### [Mule-Hunt ↗](https://github.com/sohamvjadhav/Mule-Hunt)
 
@@ -30,7 +30,7 @@ Spots coordinated fraud rings in UPI payments by tracing connections between acc
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/vol-2.svg" width="100%" alt="02 · Forecasting" />
+<a href="https://github.com/sohamvjadhav/floodsense"><img src="assets/vol-2.svg" width="100%" alt="02 · Forecasting" /></a>
 
 ### [FloodSense ↗](https://github.com/sohamvjadhav/floodsense)
 
@@ -43,7 +43,7 @@ Forecasts flood risk **24–72 hours ahead** across Maharashtra’s Godavari, Kr
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/vol-3.svg" width="100%" alt="03 · Cloud systems" />
+<a href="https://github.com/sohamvjadhav/pace-atlas"><img src="assets/vol-3.svg" width="100%" alt="03 · Cloud systems" /></a>
 
 ### [PACE Atlas ↗](https://github.com/sohamvjadhav/pace-atlas)
 
@@ -54,7 +54,7 @@ An SRE agent that investigates incidents using cloud telemetry. It traces likely
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/vol-4.svg" width="100%" alt="04 · Android" />
+<a href="https://github.com/sohamvjadhav/SpeedVolume"><img src="assets/vol-4.svg" width="100%" alt="04 · Android" /></a>
 
 ### [Speed Volume ↗](https://github.com/sohamvjadhav/SpeedVolume)
 
@@ -67,7 +67,7 @@ Adjusts volume as you move, even with the screen locked. It uses GPS on the road
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/vol-5.svg" width="100%" alt="05 · Fine-tuning" />
+<a href="https://huggingface.co/sohamvjadhav/catalyst"><img src="assets/vol-5.svg" width="100%" alt="05 · Fine-tuning" /></a>
 
 ### [Catalyst ↗](https://huggingface.co/sohamvjadhav/catalyst)
 
@@ -78,7 +78,7 @@ A Gemma 4 E2B instruction model I fine-tuned on consumer hardware to explore wha
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/vol-6.svg" width="100%" alt="06 · Education" />
+<a href="https://huggingface.co/sohamvjadhav/qwen3.5-2b-sppu-theory-qa"><img src="assets/vol-6.svg" width="100%" alt="06 · Education" /></a>
 
 ### [SPPU Theory QA ↗](https://huggingface.co/sohamvjadhav/qwen3.5-2b-sppu-theory-qa)
 
@@ -97,7 +97,3 @@ I fine-tuned Qwen3.5-2B to help students prepare for SPPU theory exams. It struc
 | **Modeling** | PyTorch · PyTorch Geometric · Hugging Face · Unsloth |
 | **Product** | TypeScript · React · Node.js · Laravel · FastAPI · Kotlin |
 | **Infrastructure** | Cloudflare · AWS · Oracle Cloud |
-
-<br />
-
-<a href="https://latticeleaf.com"><img src="https://raw.githubusercontent.com/sohamvjadhav/sohamvjadhav/main/assets/footer-albertsans.svg?v=5" width="100%" alt="Built with curiosity · Pune, India — visit latticeleaf.com" /></a>
