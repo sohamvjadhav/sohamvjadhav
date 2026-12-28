@@ -1,4 +1,4 @@
-<img src="assets/shelf.svg" width="100%" alt="Soham Jadhav — portfolio" />
+<img src="assets/shelf.svg" width="100%" alt="Soham Jadhav — animated bookshelf" />
 
 <p align="center">
   <a href="https://github.com/sohamvjadhav?tab=repositories"><strong>Repositories</strong></a>　·　
